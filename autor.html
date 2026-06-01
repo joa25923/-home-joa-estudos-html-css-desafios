@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o autor</title>
+    <link rel="shortcut icon" href="/home/joa/Downloads/livro.ico" type="image/x-icon">
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        #container{
+            background-image: url(/home/joa/Downloads/bibliotecamedieval.jpeg);
+            background-size: cover;
+            display: grid;
+            grid-template-rows: repeat(12, auto);
+            grid-template-columns: repeat(8, auto);
+            width: 100vw;
+            height: 100vh;
+            border: 1px solid yellow;
+        }
+        #cabecalho{
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 1;
+            grid-column-end: 8;
+            border: 1px solid yellow;
+        }
+        h1{
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: gold;
+            padding-top: 20px;
+            padding-bottom: -30px;
+        }
+        li{
+            display: inline-block;
+            padding: 40px 10px 10px 100px;
+            list-style-type: none;
+            text-decoration: none;
+            background-color: gold;
+            font-size: 15px;
+            padding-top: 10px;
+            padding-bottom: -30px;
+        }
+        #secao{
+            grid-row-start: 2;
+            grid-row-end: 11;
+            grid-column-start: 1;
+            grid-column-end: 7;
+            border: 1px solid yellow;
+        }
+        #lateral{
+            grid-row-start: 2;
+            grid-row-end: 11;
+            grid-column-start: 7;
+            grid-column-end: 8;
+            border: 1px solid yellow;
+        }
+        h6{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: #ffd700;
+            text-align: center;
+        }
+        p, a.lateral{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: #ffd700;
+            text-align: justify;
+            text-decoration: none;
+            text-indent: 10px;
+        }
+        .rodape{
+            grid-row-start: 11;
+            grid-row-end: 12;
+            grid-column-start: 7;
+            grid-column-end: 8;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="cabecalho">
+            <h1>Sobre o criador do site</h1>
+            <menu>
+                <nav>
+                    <ul>
+                        <li><a href="bibliotecavirtual.html">Home</a></li>
+                        <li><a href="sobre.html"></a>Sobre a Biblioteca Virtual</li>
+                        <li><a href="autor.html"></a>Sobre o autor</li>
+                        <li><a href="inscreva.html">Inscreva-se</a></li>
+                        <li><a href="login.html"></a>Login</li>
+                        <li><a href="contato.html"></a>Contato</li>
+                    </ul>
+                </nav>
+            </menu>
+        </div>
+        <div id="secao">
+            <p>João - sim, ele prefere ser chamado só pelo primeiro nome na Internet - é o criador e administrador da Biblioteca 
+                Virtual. Além da paixão pela leitura, ele é um entusiasta da escrita de ficção. 
+
+            </p>
+        </div>
+        <div id="rodape">
+            
+        </div>
+    </div>
+</body>
+</html>
